@@ -2,3 +2,6 @@
 data/
 *.html.bak
 node_modules/
+# 채운 리서치 노트(패턴 B)는 비공개 폴더에만 둔다
+notes.md
+research.md

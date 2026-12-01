@@ -27,7 +27,7 @@
 - Perplexity 질의에는 의뢰인 성명·사건번호·지번·상대방·금액을 넣지 않는다. 쟁점을 법률용어로만 쓴다.
 - Perplexity가 제시한 판례·조문은 법제처 MCP로 원문 확인 전까지 【확인 필요】.
 - 한 작업당 Perplexity 호출은 3회 이내. 그 이상은 사람에게 묻는다.
-- 시작은 패턴 B(Perplexity 웹 → `notes.md` → 클로드 검증). MCP 자동 호출(패턴 A)은 의뢰인 정보 없는 작업에만.
+- 시작은 패턴 B(Perplexity 웹 → `notes.md` → 클로드 검증). 양식: `docs/templates/notes-template.md` (채운 파일은 비공개 폴더에만). MCP 자동 호출(패턴 A)은 의뢰인 정보 없는 작업에만.
 - API 키는 채팅·커밋에 넣지 않는다. MCP 패키지명은 설치 전 Perplexity 공식 문서로 확인.
 
 ## 학습로그 (실수·법원 경향 누적, 기존 행 삭제 금지)
